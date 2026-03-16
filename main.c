@@ -38,6 +38,9 @@ int main(void)
 
 }
 
-void checkBalance(float balance);
+void checkBalance(float balance)
+{
+   printf("\n Your Balance: %.2f", balance);
+};
 float deposite(int balance);
 float withdraw(float balance);
