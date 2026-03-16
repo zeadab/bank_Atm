@@ -42,5 +42,20 @@ void checkBalance(float balance)
 {
    printf("\n Your Balance: %.2f", balance);
 };
-float deposite(int balance);
+float deposite()
+{
+   float balance;
+   printf("\n Enter the balance: ");
+   scanf("%f", &balance);
+   if(balance<0)
+   {
+      printf("\n The balance cannot be negative");
+      return 0.0f;
+   }else
+   {
+      printf("\n Successfully deposited%.2f", balance);
+      return balance;
+   }
+
+};
 float withdraw(float balance);
