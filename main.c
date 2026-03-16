@@ -31,6 +31,7 @@ int main(void)
          break;
          case 4:
          printf("\n Thank u for choosing our bank");
+         default: printf("\nInvalid choice");
       }
 
    }while(choice!=4);
