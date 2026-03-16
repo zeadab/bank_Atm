@@ -58,4 +58,22 @@ float deposite()
    }
 
 };
-float withdraw(float balance);
+float withdraw(float balance)
+{
+   float Wbalance;
+printf("\nplease Enter the amount that you want to withdraw");
+   scanf("%f", &Wbalance);
+   if (Wbalance<0)
+   {
+      printf("\n The amount cannot be negative");
+      return 0.0f;
+   }else if(balance<Wbalance)
+   {
+      printf("there is not enough Money in your Acount, your balance is : %.2f", balance);
+      return 0.0f;
+   }else
+   {
+      printf("\n Successfully withdrawed %.2f", Wbalance);
+      return Wbalance;
+   }
+};
